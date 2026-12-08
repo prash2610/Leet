@@ -12,4 +12,7 @@ public class Leet1929 {
         }
         System.out.println(Arrays.toString(res));
     }
+
+
+
 }
