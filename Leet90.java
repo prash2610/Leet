@@ -14,9 +14,9 @@ public class Leet90 {
     public static List<List<Integer>> helper(int[] num, int curr, List<List<Integer>> finalList, List<Integer>currList){
 
         if(curr>=num.length){
-            // if(finalList.contains(currList)){
-            //     return finalList;
-            // }
+            if(finalList.contains(currList)){
+                return finalList;
+            }
             finalList.add(new ArrayList<>(currList));
             return  finalList;
         }
